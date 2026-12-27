@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0f2942;
+  --color-navy-light: #173a5e;
+  --color-teal: #0d6e6e;
+  --color-teal-soft: #e6f4f4;
+  --color-medical: #16a34a;
+  --color-medical-hover: #15803d;
+  --color-clinical-bg: #f8fafc;
+  --color-ink: #1e293b;
+  --font-heading: "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-size: 16px;
+  }
+
+  html.large-text-mode {
+    font-size: 18px;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: #0f2942;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding-bottom: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: #ffffff !important;
+  }
+
+  .qr-placard {
+    max-width: 100% !important;
+    width: 100% !important;
+    box-shadow: none !important;
+    border: 3px solid #0f2942 !important;
+    page-break-inside: avoid;
+  }
+}
