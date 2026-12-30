@@ -42,7 +42,7 @@ export const DEFAULT_PHARMACY_CONFIG: PharmacyConfig = {
       dutyHours: "9:00 AM – 9:30 PM (Full-Time Supervised)",
       verified: true,
       isPrimary: true,
-      photoUrl: "/images/pharmacists/mohammad-arsh.jpeg",
+      photoUrl: "/images/pharmacists/mohammad-arsh.svg",
       certificateUrl: "",
     },
     {
@@ -53,7 +53,7 @@ export const DEFAULT_PHARMACY_CONFIG: PharmacyConfig = {
       dutyHours: "9:00 AM – 9:30 PM (Registered Pharmacist)",
       verified: true,
       isPrimary: false,
-      photoUrl: "/images/pharmacists/danish-khan.jpeg",
+      photoUrl: "/images/pharmacists/danish-khan.svg",
       certificateUrl: "",
     },
     {
@@ -64,7 +64,7 @@ export const DEFAULT_PHARMACY_CONFIG: PharmacyConfig = {
       dutyHours: "9:00 AM – 9:30 PM (Registered Pharmacist)",
       verified: true,
       isPrimary: false,
-      photoUrl: "/images/pharmacists/amit-kumar-jain.jpeg",
+      photoUrl: "/images/pharmacists/amit-kumar-jain.svg",
       certificateUrl: "",
     },
   ],
