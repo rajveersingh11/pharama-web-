@@ -120,6 +120,7 @@ export function App() {
             onChangeStoreMode={setStoreMode}
             stockUpdatedDate={stockUpdatedDate}
             medicineCount={medicines.length}
+            medicines={medicines}
             lang={lang}
             onNavigate={navigate}
             onQuickSearch={handleQuickSearch}

@@ -60,11 +60,11 @@ export function Header({
           }}
           className="flex items-center gap-3 min-w-0 text-left cursor-pointer"
         >
-          <div className="w-10 h-10 rounded-md bg-[#0f2942] flex items-center justify-center shrink-0">
-            <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white" aria-hidden="true">
-              <path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6V4z" />
-            </svg>
-          </div>
+          <img
+            src="/images/logo.png"
+            alt={`${config.pharmacyName} Logo`}
+            className="w-10 h-10 rounded-md object-contain bg-white border border-slate-200 p-0.5 shrink-0"
+          />
           <div className="flex flex-col min-w-0">
             <span className="font-bold text-[#0f2942] text-base sm:text-lg truncate max-w-[210px] sm:max-w-[360px]">
               {config.pharmacyName}

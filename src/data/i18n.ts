@@ -27,6 +27,15 @@ export const TRANSLATIONS: Record<
       snapshotEyebrow: string;
       snapshotTitle: string;
       viewQrLink: string;
+      featuredEyebrow: string;
+      featuredTitle: string;
+      featuredSubtitle: string;
+      viewAllStock: string;
+      teamEyebrow: string;
+      teamTitle: string;
+      teamSubtitle: string;
+      retailPriceLabel: string;
+      ptrPriceLabel: string;
     };
     checklist: {
       licenseTitle: string;
@@ -106,6 +115,15 @@ export const TRANSLATIONS: Record<
       snapshotEyebrow: "3-Second Verification",
       snapshotTitle: "UPFSDA Compliance Snapshot",
       viewQrLink: "View Counter QR Standee →",
+      featuredEyebrow: "Available Medicines",
+      featuredTitle: "Featured Medicine Stock",
+      featuredSubtitle: "Verified stock preview. Switch to Hospital View for wholesale PTR.",
+      viewAllStock: "View All Medicines →",
+      teamEyebrow: "Our Team",
+      teamTitle: "Qualified Registered Pharmacists",
+      teamSubtitle: "UP Pharmacy Council registered professionals supervising every prescription.",
+      retailPriceLabel: "Retail MRP",
+      ptrPriceLabel: "PTR (Hospital)",
     },
     checklist: {
       licenseTitle: "Drug License Displayed",
@@ -184,6 +202,15 @@ export const TRANSLATIONS: Record<
       snapshotEyebrow: "3-सेकंड सत्यापन",
       snapshotTitle: "UPFSDA अनुपालन सारांश",
       viewQrLink: "काउंटर QR स्टैंडी देखें →",
+      featuredEyebrow: "उपलब्ध दवाइयाँ",
+      featuredTitle: "प्रमुख दवा स्टॉक",
+      featuredSubtitle: "सत्यापित स्टॉक पूर्वावलोकन। थोक PTR देखने के लिए हॉस्पिटल व्यू चुनें।",
+      viewAllStock: "सभी दवाइयाँ देखें →",
+      teamEyebrow: "हमारी टीम",
+      teamTitle: "पंजीकृत योग्य फ़ार्मासिस्ट",
+      teamSubtitle: "UP फ़ार्मेसी काउंसिल में पंजीकृत विशेषज्ञ जो हर पर्चे की जांच करते हैं।",
+      retailPriceLabel: "खुदरा मूल्य",
+      ptrPriceLabel: "PTR (हॉस्पिटल)",
     },
     checklist: {
       licenseTitle: "ड्रग लाइसेंस प्रदर्शित",
